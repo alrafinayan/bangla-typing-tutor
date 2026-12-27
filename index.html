@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bangla Typing Tutor — বাংলা টাইপিং অনুশীলন</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main class="card">
+  <h1>⌨️ Bangla Typing Tutor</h1>
+  <p class="sub">Practice Bangla typing with graded lessons, live speed (WPM) and accuracy, and mistake highlighting. Works with Avro, Bijoy or any Bangla keyboard.</p>
+  <p id="suggestion" class="suggestion"></p>
+  <div id="lessons" class="lessons"></div>
+
+  <div class="stats">
+    <div><strong id="wpm">0</strong><span>WPM</span></div>
+    <div><strong id="accuracy">100%</strong><span>Accuracy</span></div>
+    <div><strong id="time">0s</strong><span>Time</span></div>
+  </div>
+
+  <p id="target" class="target" lang="bn"></p>
+  <textarea id="input" rows="3" lang="bn" placeholder="এখানে টাইপ করা শুরু করুন…" autocomplete="off" autocapitalize="off" spellcheck="false"></textarea>
+  <p id="result" class="result"></p>
+  <button id="restart" class="primary">Restart lesson</button>
+</main>
+<script src="js/lessons.js"></script>
+<script src="js/logic.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

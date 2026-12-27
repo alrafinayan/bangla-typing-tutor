@@ -1,0 +1,1 @@
+{"author":"Al Rafi Nayan","description":"Bangla typing practice web app with graded lessons, live WPM/accuracy and mistake highlighting.","license":"MIT","name":"bangla-typing-tutor","scripts":{"test":"node --test"},"version":"1.0.0"}
